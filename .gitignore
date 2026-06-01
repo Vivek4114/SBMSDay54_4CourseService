@@ -1,0 +1,23 @@
+﻿# Compiled Java
+*.class
+target/
+bin/
+
+# Eclipse
+.settings/
+.classpath
+.project
+.apt_generated/
+
+# Maven / Gradle
+.mvn/
+mvnw
+mvnw.cmd
+
+# Spring Boot
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
